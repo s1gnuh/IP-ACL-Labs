@@ -10,3 +10,4 @@
 - [3 scenario demo](docs/02-demo-scenarios.md)
 - [Outline report](docs/03-report-outline.md)
 - [Phân công](docs/04-task-plan.md)
+- [Lịch đến ngày thi 4/1/2027](docs/05-schedule.md)
