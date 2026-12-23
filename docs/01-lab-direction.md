@@ -1,36 +1,36 @@
-# Đề tài và hướng làm lab
+# Lab direction
 
 **Securing a Small Enterprise Network Using IP Access Control Lists**
 
-Lab dựng một công ty nhỏ trên Cisco Packet Tracer: mô phỏng mối đe dọa, áp ACL, rồi kiểm chứng lại.
-Công ty có phòng Sales, phòng IT, một web server nội bộ và đường ra Internet.
+The lab builds a small company in Cisco Packet Tracer: simulate threats, apply ACLs, then verify the results.
+The company has a Sales department, an IT department, an internal web server and an Internet connection.
 
-| Lớp bảo vệ | Mối đe dọa | Loại ACL |
+| Protection layer | Threat | ACL type |
 | --- | --- | --- |
-| Phân vùng nội bộ | Máy Sales bị xâm nhập, lan sang IT và server | Extended |
-| Bảo vệ quản trị | Truy cập trái phép vào router | Standard |
-| Lọc biên | Dò quét và giả mạo IP từ Internet | Extended |
+| Internal segmentation | A compromised Sales PC spreading to IT and the server | Extended |
+| Management protection | Unauthorized access to the router | Standard |
+| Perimeter filtering | Scanning and IP spoofing from the Internet | Extended |
 
-## Ma trận truy cập
+## Access matrix
 
-Chính sách chung để thiết kế, demo và kiểm thử cùng bám theo.
+This is the shared policy that design, demo and testing all follow.
 
-| Từ \ Đến | Web server | Mạng IT | Quản trị router (SSH) |
+| From \ To | Web server | IT network | Router management (SSH) |
 | --- | --- | --- | --- |
-| Sales | Chỉ web (HTTP) | Chặn | Chặn |
-| IT | Cho phép | Cho phép | Cho phép |
-| Internet | Chỉ web (HTTP) | Chặn kết nối mới | Chặn |
+| Sales | Web (HTTP) only | Blocked | Blocked |
+| IT | Allowed | Allowed | Allowed |
+| Internet | Web (HTTP) only | New connections blocked | Blocked |
 
-ACL không theo dõi trạng thái, nên IT ping sang Sales cũng sẽ thất bại vì gói trả lời bị chặn.
+ACLs do not track connection state, so a ping from IT to Sales also fails because the reply is blocked.
 
-## Sơ đồ mạng
+## Network diagram
 
 ```mermaid
 flowchart LR
   S["Sales (VLAN 10)<br/>192.168.10.0/24"] --- SW[Switch]
   I["IT (VLAN 20)<br/>192.168.20.0/24"] --- SW
-  SW --- R1["Router R1<br/>Áp ACL"]
+  SW --- R1["Router R1<br/>Applies ACLs"]
   R1 --- W["Web server<br/>192.168.30.10"]
-  R1 ---|203.0.113.0/24| ISP[Router ISP]
+  R1 ---|203.0.113.0/24| ISP[ISP router]
   ISP --- A["Attacker<br/>198.51.100.10"]
 ```

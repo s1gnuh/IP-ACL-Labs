@@ -1,57 +1,57 @@
-# Phân công và thứ tự thực hiện
+# Task plan
 
-| Vai trò | Phần phụ trách | Việc làm đầu tiên |
+| Role | Responsible for | First task |
 | --- | --- | --- |
-| Leader | 3.1–3.2, demo, ghép bài | Dựng topology trên Packet Tracer |
-| Thành viên 2 | Chapter 1 | Đọc nguồn gợi ý, viết 1.1–1.2 |
-| Thành viên 3 | 2.1–2.2 | Chốt ma trận truy cập |
-| Thành viên 4 | 2.3–2.4, Introduction, Conclusion, Abstract | Vẽ topology, lập bảng địa chỉ IP |
-| Thành viên 5 | 3.3–3.5 | Viết test case theo 3 scenario |
+| Leader | 3.1–3.2, demo, merging the report | Build the lab once the IP table is ready |
+| Member 2 | Chapter 1 | Read the suggested sources, write 1.1 and 1.3 |
+| Member 3 | 2.1–2.2 | Finalize the access matrix |
+| Member 4 | 2.3–2.4, Introduction, Conclusion, Abstract | Draw the topology and IP table |
+| Member 5 | 3.3–3.5 | Write test cases for the 3 scenarios |
 
-## Đầu việc chi tiết
+## Order of work
 
-Việc ở cột "Chờ" phải xong thì mới bắt đầu được. TV2–TV5 là Thành viên 2–5.
+Tasks in the "Waits for" column must finish first.
 
-| Mã | Đầu việc | Phụ trách | Hạn | Chờ | Sản phẩm |
+| ID | Task | Owner | Due | Waits for | Output |
 | --- | --- | --- | --- | --- | --- |
-| T1 | Chốt đề tài, ma trận truy cập; hỏi hạn nộp report và tiêu chí chấm | Cả nhóm | 23/12 | — | Ma trận đã chốt |
-| T2 | Vẽ topology, lập bảng địa chỉ IP và cổng | TV4 | 24/12 | T1 | Sơ đồ, bảng IP |
-| T3 | Lập bảng rule và vị trí đặt ACL; viết 2.3–2.4 | TV4 | 26/12 | T2 | Bảng rule, 2.3–2.4 |
-| T4 | Viết lý thuyết ACL (2.1) | TV3 | 26/12 | — | 2.1 kèm hình |
-| T5 | Phân tích mối đe dọa (2.2) | TV3 | 26/12 | T1 | 2.2 |
-| T6 | Viết tổng quan và nghiên cứu liên quan (1.1, 1.3) | TV2 | 26/12 | — | 1.1, 1.3 |
-| T7 | Viết yêu cầu và hướng tiếp cận (1.2, 1.4) | TV2 | 26/12 | T1 | 1.2, 1.4 |
-| T8 | Viết test case cho 3 scenario | TV5 | 25/12 | T1 | Bảng test case |
-| T9 | Dựng lab, cấu hình mạng và SSH, chưa có ACL | Leader | 26/12 | T2 | File lab gốc |
-| T10 | Chạy test case trước khi có ACL | TV5, Leader | 27/12 | T8, T9 | Ảnh baseline |
-| T11 | Áp ACL từng lớp | Leader | 28/12 | T3, T10 | File lab hoàn chỉnh |
-| T12 | Kiểm thử sau ACL, chụp bộ đếm rule | TV5 | 29/12 | T11 | Ảnh kết quả |
-| T13 | Viết 3.1–3.2 | Leader | 30/12 | T11 | 3.1–3.2 |
-| T14 | Viết 3.3–3.5 | TV5 | 30/12 | T12 | 3.3–3.5 |
-| T15 | Viết Introduction | TV4 | 26/12 | T1 | Introduction |
-| T16 | Viết Conclusion và Abstract | TV4 | 31/12 | T14 | Conclusion, Abstract |
-| T17 | Ghép report, mục lục, References | Leader | 1/1 | T3–T7, T13–T16 | Report hoàn chỉnh |
-| T18 | Mỗi người làm slide phần mình | Cả nhóm | 2/1 | T17 | Bộ slide |
-| T19 | Tập demo, quay video dự phòng | Leader, cả nhóm | 2/1 | T12 | Video dự phòng |
-| T20 | Tổng duyệt, tập trả lời câu hỏi | Cả nhóm | 3/1 | T18, T19 | Sẵn sàng báo cáo |
+| T1 | Agree on the title and access matrix; ask about the report deadline and grading criteria | Whole team | 23 Dec | — | Agreed matrix |
+| T2 | Draw the topology, build the IP and port table | Member 4 | 24 Dec | T1 | Diagram, IP table |
+| T3 | Build the rule table and ACL placement; write 2.3–2.4 | Member 4 | 26 Dec | T2 | Rule table, 2.3–2.4 |
+| T4 | Write ACL theory (2.1) | Member 3 | 26 Dec | — | 2.1 with figures |
+| T5 | Analyze threats (2.2) | Member 3 | 26 Dec | T1 | 2.2 |
+| T6 | Write the overview and related work (1.1, 1.3) | Member 2 | 26 Dec | — | 1.1, 1.3 |
+| T7 | Write requirements and approach (1.2, 1.4) | Member 2 | 26 Dec | T1 | 1.2, 1.4 |
+| T8 | Write test cases for the 3 scenarios | Member 5 | 25 Dec | T1 | Test case table |
+| T9 | Build the lab with network and SSH, no ACLs yet | Leader | 26 Dec | T2 | Base lab file |
+| T10 | Run the test cases before ACLs | Member 5, Leader | 27 Dec | T8, T9 | Baseline screenshots |
+| T11 | Apply ACLs layer by layer | Leader | 28 Dec | T3, T10 | Finished lab file |
+| T12 | Test with ACLs, capture rule counters | Member 5 | 29 Dec | T11 | Result screenshots |
+| T13 | Write 3.1–3.2 | Leader | 30 Dec | T11 | 3.1–3.2 |
+| T14 | Write 3.3–3.5 | Member 5 | 30 Dec | T12 | 3.3–3.5 |
+| T15 | Write the Introduction | Member 4 | 26 Dec | T1 | Introduction |
+| T16 | Write the Conclusion and Abstract | Member 4 | 31 Dec | T14 | Conclusion, Abstract |
+| T17 | Merge the report, contents, References | Leader | 1 Jan | T3–T7, T13–T16 | Full report |
+| T18 | Each member makes slides for their part | Whole team | 2 Jan | T17 | Slide deck |
+| T19 | Practice the demo, record a backup video | Leader, whole team | 2 Jan | T12 | Backup video |
+| T20 | Final rehearsal, practice Q&A | Whole team | 3 Jan | T18, T19 | Ready to present |
 
-## Chuỗi làm lab (quyết định tiến độ)
+## Lab chain (sets the pace)
 
 ```mermaid
 flowchart TD
-  T1[T1 Chốt yêu cầu] --> T2[T2 Topology, IP]
-  T1 --> T8[T8 Test case]
-  T2 --> T3[T3 Bảng rule]
-  T2 --> T9[T9 Dựng lab]
-  T8 --> T10[T10 Chụp baseline]
+  T1[T1 Agree scope] --> T2[T2 Topology, IP]
+  T1 --> T8[T8 Test cases]
+  T2 --> T3[T3 ACL rule table]
+  T2 --> T9[T9 Build lab]
+  T8 --> T10[T10 Baseline tests]
   T9 --> T10
-  T3 --> T11[T11 Áp ACL]
+  T3 --> T11[T11 Apply ACLs]
   T10 --> T11
-  T11 --> T12[T12 Test sau ACL]
-  T12 --> W[T13-T16 Viết bài]
-  W --> T17[T17 Ghép report]
-  T12 --> T19[T19 Tập demo]
-  T17 --> T18[T18 Làm slide]
-  T18 --> T20[T20 Tổng duyệt]
+  T11 --> T12[T12 Post-ACL tests]
+  T12 --> W[T13-T16 Writing]
+  W --> T17[T17 Merge report]
+  T12 --> T19[T19 Demo practice]
+  T17 --> T18[T18 Slides]
+  T18 --> T20[T20 Final rehearsal]
   T19 --> T20
 ```

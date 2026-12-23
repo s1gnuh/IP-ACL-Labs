@@ -1,13 +1,13 @@
-# 3 scenario demo
+# Demo scenarios
 
-Mỗi scenario đều chạy hai lần, trước và sau khi áp ACL.
+Each scenario runs twice, before and after applying the ACLs.
 
-| Scenario | Cách thử | Trước ACL | Sau ACL | Ý nghĩa |
+| Scenario | Test | Before ACL | After ACL | Purpose |
 | --- | --- | --- | --- | --- |
-| 1. Chặn lây lan nội bộ | Sales thử tới IT, server và SSH router; IT thử SSH router | Tới được hết | Sales chỉ mở được web; IT vẫn SSH được | Least privilege |
-| 2. Chặn truy cập từ Internet | Attacker mở web, ping server, thử SSH router | Tới được hết | Chỉ mở được web | Giảm bề mặt tấn công |
-| 3. Chống giả mạo IP | Router ISP gửi gói mang địa chỉ nguồn thuộc dải Sales | Gói đến được server | Bị chặn ngay ở cổng ngoài của R1 | Lọc chống spoofing |
+| 1. Block lateral movement | Sales tries to reach IT, the server and router SSH; IT tries router SSH | Everything is reachable | Sales can only open the web page; IT can still SSH | Least privilege |
+| 2. Block access from the Internet | Attacker opens the web page, pings the server, tries router SSH | Everything is reachable | Only the web page opens | Smaller attack surface |
+| 3. Block IP spoofing | The ISP router sends packets with a Sales source address | Packets reach the server | Dropped at R1's outside port | Anti-spoofing filtering |
 
-Ở scenario 3, ping không có phản hồi kể cả khi chưa có ACL. Bằng chứng là Simulation Mode và bộ đếm của rule chặn.
+In scenario 3, the ping gets no reply even without ACLs. The evidence is Simulation Mode and the match counter of the deny rule.
 
-Kết demo bằng giới hạn: ACL không phát hiện được tấn công đi qua cổng web đã mở. Cần thêm firewall và IDS/IPS.
+Close the demo with the limitation: ACLs cannot detect attacks that pass through the open web port. A firewall and IDS/IPS are also needed.

@@ -26,12 +26,10 @@ Each scenario runs twice, before and after applying the ACLs.
 
 ## Documents
 
-| Document | Language |
-| --- | --- |
-| [Report outline](docs/03-report-outline.md) | English |
-| [Lab direction and access matrix](docs/01-lab-direction.md) | Vietnamese |
-| [Demo scenarios](docs/02-demo-scenarios.md) | Vietnamese |
-| [Task plan](docs/04-task-plan.md) | Vietnamese |
-| [Schedule](docs/05-schedule.md) | Vietnamese |
+- [Lab direction and access matrix](docs/01-lab-direction.md)
+- [Demo scenarios](docs/02-demo-scenarios.md)
+- [Report outline](docs/03-report-outline.md)
+- [Task plan](docs/04-task-plan.md)
+- [Schedule](docs/05-schedule.md)
 
 Final exam: 4 January 2027.
