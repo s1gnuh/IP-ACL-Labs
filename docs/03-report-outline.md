@@ -1,44 +1,44 @@
-# Outline report
+# Report outline
 
-Report viết bằng tiếng Anh theo format mẫu. Ghi chú tiếng Việt là nội dung cần viết.
+The report follows the template format. The note after each item says what to write.
 
 ## Front matter
-- Abstract: tóm tắt vấn đề, giải pháp, kết quả
+- Abstract: short summary of the problem, solution and results
 - Table of Contents
 - List of Figures and Tables
 - List of Abbreviations (if necessary)
 
 ## Introduction
-- Motivation and Problem Statement: vì sao cần kiểm soát truy cập trong mạng doanh nghiệp nhỏ
-- Research Objectives: phân vùng nội bộ, bảo vệ quản trị, lọc biên
-- Research Scope: IP ACL (standard, extended) trong môi trường mô phỏng
-- Research Methodology: thiết kế, mô phỏng, so sánh trước và sau
-- Thesis Structure: các công việc cần làm để đạt mục tiêu
+- Motivation and Problem Statement: why a small enterprise network needs access control
+- Research Objectives: internal segmentation, management protection, perimeter filtering
+- Research Scope: IP ACLs (standard and extended) in a simulated environment
+- Research Methodology: design, simulate, compare before and after
+- Thesis Structure: the tasks carried out to meet the objectives
 
 ## Chapter 1. Overview and Related Work
-- 1.1. Background and overview of the research topic: ACL trong an ninh mạng, least privilege, defense in depth
-- 1.2. Problem definition and requirements: mô tả công ty, tài sản cần bảo vệ, yêu cầu bảo mật
-- 1.3. Review of related studies and existing solutions: các tài liệu ở References, so sánh ACL với firewall
-- 1.4. Research gaps and proposed approach: gắn từng rule với mối đe dọa và đánh giá cả giới hạn
+- 1.1. Background and overview of the research topic: ACLs in network security, least privilege, defense in depth
+- 1.2. Problem definition and requirements: the company scenario, assets to protect, security requirements
+- 1.3. Review of related studies and existing solutions: the sources under References, ACLs compared with firewalls
+- 1.4. Research gaps and proposed approach: map each rule to a threat and assess the limits too
 
 ## Chapter 2. Theoretical Background and Methodology / System Analysis and Design and Proposed Methodology
-- 2.1. Fundamental theories and technologies: standard, extended, wildcard mask, thứ tự xử lý, implicit deny, stateless
-- 2.2. Analysis of the research problem: mối đe dọa và ma trận truy cập
-- 2.3. Proposed methods, algorithms, or system design: topology, địa chỉ IP, bảng rule, vị trí đặt ACL
-- 2.4. Justification for the selected approach: vì sao chọn IP ACL
+- 2.1. Fundamental theories and technologies: standard and extended ACLs, wildcard masks, processing order, implicit deny, stateless filtering
+- 2.2. Analysis of the research problem: threats and the access matrix
+- 2.3. Proposed methods, algorithms, or system design: topology, IP addressing, rule table, ACL placement
+- 2.4. Justification for the selected approach: why IP ACLs
 
 ## Chapter 3. Implementation, Experiments and Evaluation
-- 3.1. Development environment and tools: Cisco Packet Tracer, thiết bị mô phỏng
-- 3.2. Implementation of the proposed solution: các bước triển khai từng lớp
-- 3.3. Experimental setup and evaluation criteria: test case; đúng chính sách, không chặn nhầm, bộ đếm rule
-- 3.4. Results and discussion: kết quả trước và sau khi áp ACL
-- 3.5. Comparison with baselines or existing methods (where applicable): so với mạng không có ACL, khi nào cần firewall, IDS/IPS
+- 3.1. Development environment and tools: Cisco Packet Tracer and the simulated devices
+- 3.2. Implementation of the proposed solution: deployment steps for each protection layer
+- 3.3. Experimental setup and evaluation criteria: test cases, policy enforced, no legitimate traffic blocked, rule match counters
+- 3.4. Results and discussion: results before and after applying the ACLs
+- 3.5. Comparison with baselines or existing methods (where applicable): against the network without ACLs, and when a firewall or IDS/IPS is needed
 
 ## Conclusion
 - Summary of the main achievements
-- Fulfillment of the research objectives: đối chiếu từng mục tiêu
-- Limitations: không kiểm tra nội dung gói, không theo dõi phiên, khó mở rộng
-- Future research directions: firewall, IDS/IPS, tự động hóa quản lý rule
+- Fulfillment of the research objectives: check each objective against the results
+- Limitations: no packet content inspection, no session tracking, hard to scale
+- Future research directions: firewall, IDS/IPS, automated rule management
 
 ## References
 - [RFC 2827 (BCP 38): Network Ingress Filtering](https://www.rfc-editor.org/info/rfc2827)
