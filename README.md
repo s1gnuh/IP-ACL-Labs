@@ -1,0 +1,9 @@
+# IP ACL Labs
+
+**Securing a Small Enterprise Network Using IP Access Control Lists**
+
+Đề tài cuối kỳ môn Network Security, Nhóm 1. Lab dựng trên Cisco Packet Tracer.
+
+## Tài liệu
+
+- [Đề tài và hướng làm lab](docs/01-lab-direction.md)
