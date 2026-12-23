@@ -2,12 +2,36 @@
 
 **Securing a Small Enterprise Network Using IP Access Control Lists**
 
-Đề tài cuối kỳ môn Network Security, Nhóm 1. Lab dựng trên Cisco Packet Tracer.
+Final exam project for the Network Security course, Group 1. The lab uses Cisco Packet Tracer.
 
-## Tài liệu
+**Status:** planning. The lab has not been built yet.
 
-- [Đề tài và hướng làm lab](docs/01-lab-direction.md)
-- [3 scenario demo](docs/02-demo-scenarios.md)
-- [Report outline](docs/03-report-outline.md)
-- [Phân công](docs/04-task-plan.md)
-- [Lịch đến ngày thi 4/1/2027](docs/05-schedule.md)
+## Overview
+
+The lab models a small company with a Sales department, an IT department, an internal web server and an Internet connection. We simulate threats, apply IP ACLs, then verify the results.
+
+| Protection layer | Threat | ACL type |
+| --- | --- | --- |
+| Internal segmentation | A compromised Sales PC spreading to IT and the server | Extended |
+| Management protection | Unauthorized access to the router | Standard |
+| Perimeter filtering | Scanning and IP spoofing from the Internet | Extended |
+
+## Demo scenarios
+
+Each scenario runs twice, before and after applying the ACLs.
+
+1. Block lateral movement from Sales
+2. Block unwanted access from the Internet
+3. Block spoofed source addresses
+
+## Documents
+
+| Document | Language |
+| --- | --- |
+| [Report outline](docs/03-report-outline.md) | English |
+| [Lab direction and access matrix](docs/01-lab-direction.md) | Vietnamese |
+| [Demo scenarios](docs/02-demo-scenarios.md) | Vietnamese |
+| [Task plan](docs/04-task-plan.md) | Vietnamese |
+| [Schedule](docs/05-schedule.md) | Vietnamese |
+
+Final exam: 4 January 2027.
